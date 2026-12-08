@@ -8,7 +8,9 @@ CLI interactiva en Python que descarga videos de YouTube como MP4 o extrae el au
 
 Todo el proyecto está en español: identificadores (`obtener_info`, `descargar_mp3`, `carpeta_destino`), mensajes al usuario (con emojis) y documentación. Mantén esa convención.
 
-**Flujo de git:** es un proyecto pequeño. Trabaja, haz commit y push directamente en `main`, sin crear ramas ni Pull Requests.
+**Flujo de git:** es un proyecto pequeño. Se trabaja directo en `main`, sin ramas ni Pull Requests. El commit, solo cuando Jonathan lo pide, y el push lo hace siempre él.
+
+**Antes de cambiar algo, lee [MEMORY.md](MEMORY.md):** el estado, los pendientes y el porqué de cada decisión, con su fecha.
 
 ## Comandos
 

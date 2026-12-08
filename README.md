@@ -30,9 +30,9 @@ Para que el descargador funcione correctamente en tu computadora, necesitas dos 
 
 El proyecto contiene los siguientes archivos principales:
 
-- 📄 [youtube_downloader.py](file:///Users/jonmircha/Sync/My/Taller/youtube-downloader/youtube_downloader.py): Código lógico en Python que realiza las consultas a la API de YouTube y gestiona las descargas usando `yt-dlp`.
-- ⚙️ [youtube_downloader.command](file:///Users/jonmircha/Sync/My/Taller/youtube-downloader/youtube_downloader.command): Acceso directo ejecutable en macOS para iniciar el descargador con un doble clic.
-- 🛠️ [setup.command](file:///Users/jonmircha/Sync/My/Taller/youtube-downloader/setup.command): Script de autodiagnóstico que verifica e instala Python 3, FFmpeg, crea el entorno virtual `.venv` e instala las dependencias (`yt-dlp`, `yt-dlp-ejs`, `deno` y `certifi`).
+- 📄 [youtube_downloader.py](youtube_downloader.py): Código lógico en Python que realiza las consultas a la API de YouTube y gestiona las descargas usando `yt-dlp`.
+- ⚙️ [youtube_downloader.command](youtube_downloader.command): Acceso directo ejecutable en macOS para iniciar el descargador con un doble clic.
+- 🛠️ [setup.command](setup.command): Script de autodiagnóstico que verifica e instala Python 3, FFmpeg, crea el entorno virtual `.venv` e instala las dependencias (`yt-dlp`, `yt-dlp-ejs`, `deno` y `certifi`).
 - 📁 `.venv/`: Directorio autogenerado que contiene el entorno virtual aislado con las dependencias necesarias.
 
 ---
@@ -42,7 +42,7 @@ El proyecto contiene los siguientes archivos principales:
 Puedes realizar todo el diagnóstico e instalación de forma completamente automática.
 
 ### Método Automático (Recomendado en macOS)
-Simplemente haz doble clic sobre el archivo [setup.command](file:///Users/jonmircha/Sync/My/Taller/youtube-downloader/setup.command).
+Simplemente haz doble clic sobre el archivo [setup.command](setup.command).
 
 El script realizará las siguientes comprobaciones y acciones:
 1. **Verificará Python 3**: Si no lo tienes, te guiará para descargarlo.
@@ -56,7 +56,7 @@ El script realizará las siguientes comprobaciones y acciones:
 
 Una vez completada la configuración previa:
 
-1. Haz doble clic en [youtube_downloader.command](file:///Users/jonmircha/Sync/My/Taller/youtube-downloader/youtube_downloader.command).
+1. Haz doble clic en [youtube_downloader.command](youtube_downloader.command).
 2. Pega la **URL** del video de YouTube que quieres descargar y presiona `Enter`.
 3. Revisa la información del video mostrada en pantalla.
 4. Elige una opción:
